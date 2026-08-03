@@ -31,11 +31,27 @@ document.addEventListener('DOMContentLoaded',function(){
     var progress = document.querySelector('.loader-progress');
     if(!loader || !progress) return;
 
-    // gather images from DOM plus backgrounds we know
+    // gather images from DOM
     var srcs = Array.from(document.images).map(function(i){return i.src}).filter(Boolean);
-    // include background used by hero (site-relative)
-    srcs.push('Asset/Background/bg-home.png');
-    // ensure landing image also included
+    // include computed background-image url for .hero if present
+    try{
+      var hero = document.querySelector('.hero');
+      if(hero){
+        var bg = window.getComputedStyle(hero).backgroundImage || '';
+        var m = bg.match(/url\(["']?(.*?)["']?\)/);
+        if(m && m[1]){
+          // push resolved absolute URL
+          var url = m[1];
+          // ignore gradients and data urls
+          if(!url.startsWith('linear-gradient') && !url.startsWith('data:')){
+            // If url is relative, new Image will resolve it relative to the page
+            srcs.push(url);
+          }
+        }
+      }
+    }catch(e){}
+
+    // ensure landing image also included (relative path)
     srcs.push('Asset/Landing-Page/M-Landing.png');
 
     // make unique
