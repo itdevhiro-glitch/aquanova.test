@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aqua Nova Academy</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader" aria-hidden="false">
+      <div class="loader-inner">
+        <img src="Asset/LOGO/Logo-AquaNova.png" alt="Aqua Nova Academy" class="loader-logo" onerror="this.style.display='none'">
+        <div class="loader-title">Aqua Nova Academy</div>
+        <div class="loader-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+          <div class="loader-progress" style="width:0%"></div>
+        </div>
+        <div class="loader-sub">Preparing the stage…</div>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">
+          <img src="Asset/LOGO/Logo-AquaNova.png" alt="Aqua Nova Academy" onerror="this.style.display='none'" />
+          <span class="brand">Aqua Nova Academy</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="Page/talents.html">Talents</a></li>
+            <li><a href="Page/about-us.html">About Us</a></li>
+            <li><a href="Page/careers.html">Careers</a></li>
+            <li><a href="Page/news.html">News</a></li>
+            <li><a href="Page/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 class="hero-title">Shine Together,
+              <span class="accent">Create the Future.</span>
+            </h1>
+            <p class="hero-sub">Aqua Nova Academy is a professional VTuber agency dedicated to nurturing talents and delivering inspiring entertainment to the world.</p>
+            <div class="hero-cta">
+              <a class="btn primary" href="#discover">Discover More</a>
+            </div>
+
+            <ul class="features">
+              <li>
+                <strong>Talent Development</strong>
+              </li>
+              <li>
+                <strong>Professional Support</strong>
+              </li>
+              <li>
+                <strong>Global Reach</strong>
+              </li>
+              <li>
+                <strong>Community Driven</strong>
+              </li>
+            </ul>
+            <div class="socials">
+              <a href="#">YouTube</a>
+              <a href="#">Twitter</a>
+              <a href="#">Discord</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="Asset/Landing-Page/M-Landing.png" alt="Hero artwork" />
+          </div>
+        </div>
+      </section>
+
+      <section id="discover" class="discover container">
+        <h2>What we offer</h2>
+        <p>We support talents with training, production, and global marketing.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Aqua Nova Academy — All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="JS/main.js"></script>
+  </body>
+</html>
